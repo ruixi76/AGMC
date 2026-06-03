@@ -1,0 +1,21 @@
+# 1. 用户明确指定忽略的模块
+code/model/
+code/pre_trained_weights/
+code/pancreas/
+
+# 2. 训练产物与结果
+model/
+result/
+
+# 3. 临时草稿文件 (视情况决定是否取消注释)
+a.py
+b.py
+
+# 4. Python 缓存
+__pycache__/
+*.py[cod]
+
+# 5. IDE 及系统环境文件
+.idea/
+.vscode/
+.DS_Store
